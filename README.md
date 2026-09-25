@@ -2,7 +2,7 @@
 
 # Syahbandi
 
-### DevOps & Developer - automating work so the server can do the overtime.
+### DevOps - automating work so the server can do the overtime.
 
 <p>
   <a href="mailto:syahbandi@vanila.id"><img src="https://img.shields.io/badge/Email-syahbandi@vanila.id-181717?style=flat-square&logo=gmail&logoColor=white" /></a>
