@@ -1,6 +1,6 @@
 <div align="center">
 
-# Syahbandi Asanagi
+# Asanagi Syahbandi
 
 DevOps. I automate work so the server can do the overtime.
 
@@ -21,7 +21,3 @@ DevOps. I automate work so the server can do the overtime.
 </p>
 
 ---
-
-Open to Senior DevOps roles, automation consulting, and infra contracts.
-
-Off-hours: my wife is **Asanagi Umi**. I just do the IT support.
