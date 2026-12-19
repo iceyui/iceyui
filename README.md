@@ -21,3 +21,6 @@ DevOps. I automate work so the server can do the overtime.
 </p>
 
 ---
+
+## Kememberan
+<img width="2480" height="1754" alt="sertifikat-iceyui (1)" src="https://github.com/user-attachments/assets/e8f5c30f-a5bb-4010-9bc5-f2c12afb3e4b" />
